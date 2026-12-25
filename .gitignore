@@ -1,0 +1,12 @@
+.env
+.env.*
+node_modules/
+.vscode/
+.netlify/
+*.log
+.DS_Store
+Thumbs.db
+
+leeme.txt
+SEO-PASOS.txt
+poner-dominio.py

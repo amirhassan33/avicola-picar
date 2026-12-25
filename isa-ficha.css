@@ -1,0 +1,69 @@
+.isa-ficha .px-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-bottom: 10px
+}
+
+.isa-ficha .px-stats .px-stat:nth-child(n) {
+    grid-column: span 1
+}
+
+.isa-ficha .px-stat strong {
+    font-size: clamp(21px, 2.8vw, 39px);
+    line-height: 1.05
+}
+
+.isa-note {
+    text-align: center;
+    font-style: italic;
+    margin: 0 0 22px;
+    font-size: clamp(14px, 1.5vw, 20px)
+}
+
+.isa-ficha .hy-info {
+    align-items: center
+}
+
+.isa-ficha .hy-info article:first-child {
+    background: #fce9eb;
+    border: 0
+}
+
+.isa-ficha .hy-info .hy-vax {
+    grid-row: auto;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 12px
+}
+
+.isa-ficha .hy-info .hy-vax .isa-vax-note {
+    grid-column: 1/-1;
+    border-top: 1px solid #dba016;
+    padding-top: 10px;
+    text-align: center;
+    font-style: italic
+}
+
+.isa-ficha .hy-source:before,
+.isa-ficha .hy-source:after {
+    display: none
+}
+
+.isa-ficha .hy-source p {
+    max-width: 100%
+}
+
+@media(max-width:850px) {
+    .isa-ficha .px-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .isa-ficha .hy-info .hy-vax {
+        grid-column: auto
+    }
+}
+
+@media(max-width:480px) {
+    .isa-ficha .px-stats {
+        grid-template-columns: 1fr
+    }
+}
